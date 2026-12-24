@@ -1,0 +1,17 @@
+{
+  "raw_rows": 1067371,
+  "clean_rows": 1061164,
+  "sales_rows": 1041670,
+  "cancellation_rows": 19494,
+  "revenue_gbp": 20972594.57,
+  "orders": 40077,
+  "customers": 5878,
+  "countries": 43,
+  "products": 4917,
+  "avg_order_value_gbp": 523.31,
+  "cancellation_invoices": 8292,
+  "cancellation_rate_pct": 17.14,
+  "cancelled_value_gbp": 1526667.86,
+  "date_from": "2009-12-01",
+  "date_to": "2011-12-09"
+}
